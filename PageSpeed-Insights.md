@@ -1,6 +1,3 @@
-<img width="959" height="437" alt="image" src="https://github.com/user-attachments/assets/88149328-3640-4f24-b2fa-d84b035f01ab" />
-<img width="959" height="442" alt="image" src="https://github.com/user-attachments/assets/e9495a1a-4a0b-47b9-8999-92652a1140c0" />
-
 **PageSpeed Insights test – Mobile en Desktop (Formosa Argentina)**
 Werkwijze
 
@@ -12,6 +9,7 @@ Ik heb de URL ingevoerd en de test gestart. PageSpeed Insights voert ook een Lig
 Na het uitvoeren van de test heb ik de resultaten bekeken voor zowel mobile als desktop. Van beide resultaten heb ik een screenshot gemaakt en deze toegevoegd aan mijn Wiki.
 
 **Mobile resultaten**
+<img width="959" height="437" alt="image" src="https://github.com/user-attachments/assets/88149328-3640-4f24-b2fa-d84b035f01ab" />
 
 Uit de mobile test blijkt dat de performance van de website matig is. De website laadt langzaam en het duurt lang voordat de belangrijkste content zichtbaar is.
 
@@ -25,6 +23,8 @@ er render-blocking resources zijn die het laden vertragen
 Wel is positief dat de website weinig last heeft van blokkeringen tijdens interactie en dat de layout stabiel blijft.
 
 **Desktop resultaten**
+<img width="959" height="442" alt="image" src="https://github.com/user-attachments/assets/e9495a1a-4a0b-47b9-8999-92652a1140c0" />
+
 
 De desktop test laat zien dat de website een stuk beter presteert dan op mobile.
 
