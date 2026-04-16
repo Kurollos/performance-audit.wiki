@@ -1,6 +1,3 @@
-<img width="959" height="475" alt="image" src="https://github.com/user-attachments/assets/32830b4a-68c4-493b-8335-16cac6045efd" />
-<img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/fae3935c-d202-4a81-9000-c6cbc446f8dc" />
-
 **Lighthouse Performance test – Mobile en Desktop (Formosa Argentina)**
 Voor deze opdracht heb ik een Lighthouse Performance test uitgevoerd op de website van Formosa Argentina.
 
@@ -10,6 +7,7 @@ Ik ben naar de website gegaan en heb de DevTools geopend in mijn browser. Daarna
 Hier heb ik alleen Performance geselecteerd. Ook heb ik gecontroleerd dat Clear storage aan stond en dat de throttling op default stond.
 
 **Mobile test**
+<img width="959" height="473" alt="image" src="https://github.com/user-attachments/assets/fae3935c-d202-4a81-9000-c6cbc446f8dc" />
 
 Eerst heb ik de test uitgevoerd voor mobile. Na het uitvoeren van de test heb ik een screenshot gemaakt van de score en deze toegevoegd aan mijn Wiki.
 Daarna heb ik de resultaten bekeken, vooral de metrics en diagnostics.
@@ -26,6 +24,7 @@ Daarnaast worden afbeeldingen niet goed geoptimaliseerd en wordt er veel code ge
 Wat wel goed gaat, is dat de layout stabiel blijft en niet verspringt tijdens het laden.
 
 **Desktop test**
+<img width="959" height="475" alt="image" src="https://github.com/user-attachments/assets/32830b4a-68c4-493b-8335-16cac6045efd" />
 
 Daarna heb ik de test opnieuw uitgevoerd voor desktop. Ook hiervan heb ik een screenshot gemaakt en toegevoegd aan mijn Wiki.
 Bij de desktop test presteert de website beter dan op mobile. De pagina laadt sneller en reageert soepeler.
